@@ -1,0 +1,45 @@
+import type { GlobalThemeOverrides } from "naive-ui"
+
+export const themeOverrides: GlobalThemeOverrides = {
+  common: {
+    primaryColor: "#b5613b",
+    primaryColorHover: "#c26b44",
+    primaryColorPressed: "#964925",
+    infoColor: "#3f75ad",
+    successColor: "#3e8f63",
+    warningColor: "#d48c36",
+    errorColor: "#b05042",
+    borderRadius: "18px",
+    borderRadiusSmall: "12px",
+    fontFamily: '"Avenir Next", "Segoe UI Variable", "Helvetica Neue", sans-serif',
+    fontFamilyMono: '"SFMono-Regular", "JetBrains Mono", monospace',
+    bodyColor: "#f8f4ed",
+    cardColor: "rgba(255, 250, 244, 0.92)",
+    modalColor: "#fffaf4",
+    popoverColor: "#fffaf4",
+    tableColor: "rgba(255, 251, 246, 0.88)",
+    textColorBase: "#22313f",
+    textColor1: "#22313f",
+    textColor2: "#566574",
+    textColor3: "#728190",
+  },
+  Layout: {
+    siderColor: "rgba(25, 41, 56, 0.9)",
+    headerColor: "rgba(255, 249, 242, 0.68)",
+  },
+  Menu: {
+    itemTextColorInverted: "rgba(236, 231, 226, 0.8)",
+    itemTextColorActiveInverted: "#fff6ee",
+    itemTextColorHoverInverted: "#fff6ee",
+    itemIconColorInverted: "rgba(236, 231, 226, 0.75)",
+    itemIconColorActiveInverted: "#fff6ee",
+    itemIconColorHoverInverted: "#fff6ee",
+    itemColorActiveInverted: "rgba(181, 97, 59, 0.28)",
+    itemColorHoverInverted: "rgba(255, 255, 255, 0.08)",
+    itemColorActiveHoverInverted: "rgba(181, 97, 59, 0.34)",
+    arrowColorInverted: "rgba(236, 231, 226, 0.65)",
+  },
+  Card: {
+    borderColor: "rgba(90, 109, 129, 0.14)",
+  },
+}
